@@ -32,5 +32,4 @@ Passionate about astrophotography, H-alpha solar imaging, and solar plasma resea
 - [flaregram.com](https://flaregram.com) — Real-time solar flare alerts on your phone
 - [flaregram.com/xray](https://flaregram.com/xray) — GOES X-Ray Flux Real-time 1-minute data from NOAA SWPC
 - [sss-ssg.live](https://sss-ssg.live) — Real-time solar activity & imaging platform
-- [sss-ssg.ch](https://sss-ssg.ch) — Solar & astro imaging documentation & equipment
 
