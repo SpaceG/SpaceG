@@ -19,8 +19,8 @@ Passionate about astrophotography, H-alpha solar imaging, and solar plasma resea
 ## Spacedig Labs & Platforms
 
 - [spacedig.co](https://spacedig.co) — Digital lab for space technology and research tools
-- [https://huntellect.cc](https://huntellect.cc/) — AI tools. Build-Logs From the community
-
+- [huntellect.cc](https://huntellect.cc/) — Huntellect - AI tools. Build-Logs From the community
+- [https://huntellect.cc/en/download](https://huntellect.cc/en/download) — Huntellect desk macOS - Version 0.1.2
 ---
 
 ## XclassLabs & Astro Platforms
